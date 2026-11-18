@@ -2012,7 +2012,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: -400, y: 305}
+  m_AnchoredPosition: {x: -470, y: 305}
   m_SizeDelta: {x: 635, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1178051940
@@ -8950,6 +8950,10 @@ PrefabInstance:
     - target: {fileID: 1348257519067041184, guid: 75e6c47c46e8e3040acc40be79dabf75, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3730943675047319997, guid: 75e6c47c46e8e3040acc40be79dabf75, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 335544319
       objectReference: {fileID: 0}
     - target: {fileID: 5231051080081753554, guid: 75e6c47c46e8e3040acc40be79dabf75, type: 3}
       propertyPath: m_Name
