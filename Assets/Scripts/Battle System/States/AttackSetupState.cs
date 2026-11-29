@@ -4,6 +4,16 @@ public class AttackSetupState : BattleState
 
     public override void EnterState()
     {
+        if (_system.PlayerParty.Battlers.Count <= 0)
+        {
+            _system.SetState(new PlayerLoseState(_system));
+        }
+        else if (_system.OppParty.Battlers.Count <= 0)
+        {
+            _system.SetState(new PlayerWinState(_system));
+        }
+
+
         if (_system.TurnQueue.Count <= 0)
         {
             _system.UpdateAttackPhaseFlag(true);

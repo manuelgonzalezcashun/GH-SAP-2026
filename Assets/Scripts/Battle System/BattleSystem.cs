@@ -29,6 +29,9 @@ public class BattleSystem : StateMachine
     public bool MovePhaseComplete { get; private set; }
     public bool AttackPhaseComplete { get; private set; }
 
+    public TrainerParty PlayerParty => _playerParty;
+    public TrainerParty OppParty => _oppParty;
+
     void OnValidate()
     {
         _zones = (Zone[])Enum.GetValues(typeof(Zone));
