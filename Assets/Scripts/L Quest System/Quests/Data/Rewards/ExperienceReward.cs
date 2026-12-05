@@ -1,4 +1,4 @@
-namespace Dungeon.Gameplay.Quests
+namespace CoreScene.Gameplay.Quests
 {
     public sealed class ExperienceReward : Reward
     {

@@ -1,6 +1,6 @@
 using System;
 
-namespace Dungeon.Gameplay.Quests
+namespace CoreScene.Gameplay.Quests
 {
     public abstract class Reward : IReward
     {

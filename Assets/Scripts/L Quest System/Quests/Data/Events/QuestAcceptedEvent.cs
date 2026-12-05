@@ -1,6 +1,4 @@
-using Dungeon.Core.Events;
-
-namespace Dungeon.Gameplay.Quests
+namespace CoreScene.Gameplay.Quests
 {
     public sealed class QuestAcceptedEvent : IGameplayEvent
     {

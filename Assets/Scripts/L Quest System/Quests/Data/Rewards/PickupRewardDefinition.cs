@@ -1,7 +1,7 @@
 using System;
-using Dungeon.Config.Items;
+using CoreScene.Config.Items;
 
-namespace Dungeon.Gameplay.Quests {
+namespace CoreScene.Gameplay.Quests {
 
     [Serializable]
     public class PickupRewardDefinition : RewardDefinition {

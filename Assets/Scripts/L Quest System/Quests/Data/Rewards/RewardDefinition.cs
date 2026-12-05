@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-namespace Dungeon.Gameplay.Quests {
+namespace CoreScene.Gameplay.Quests {
 
     [Serializable]
     public abstract class RewardDefinition

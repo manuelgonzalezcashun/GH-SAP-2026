@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-namespace Dungeon.Gameplay.Quests
+namespace CoreScene.Gameplay.Quests
 {
     public sealed class QuestRuntime
     {

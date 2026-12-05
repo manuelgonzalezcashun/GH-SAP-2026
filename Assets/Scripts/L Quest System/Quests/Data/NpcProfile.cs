@@ -1,5 +1,5 @@
 using UnityEngine;
-namespace Dungeon.Gameplay.Quests
+namespace CoreScene.Gameplay.Quests
 {
     [CreateAssetMenu(menuName = "Quests/Giver Profile")]
     public sealed class NpcProfile : ScriptableObject

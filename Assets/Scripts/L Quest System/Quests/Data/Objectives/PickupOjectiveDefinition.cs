@@ -1,7 +1,7 @@
 using System;
-using Dungeon.Config.Items;
+using CoreScene.Config.Items;
 
-namespace Dungeon.Gameplay.Quests {
+namespace Core.Gameplay.Quests {
 
     [Serializable]
     public class PickupObjectiveDefinition : ObjectiveDefinition {

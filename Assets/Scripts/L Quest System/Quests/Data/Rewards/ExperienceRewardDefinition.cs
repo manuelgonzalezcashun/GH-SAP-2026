@@ -1,6 +1,6 @@
 using System;
 
-namespace Dungeon.Gameplay.Quests {
+namespace CoreScene.Gameplay.Quests {
 
     [Serializable]
     public class ExperienceRewardDefinition : RewardDefinition { }

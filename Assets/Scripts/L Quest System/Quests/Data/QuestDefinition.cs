@@ -1,9 +1,9 @@
 using System;
 using System.Collections.Generic;
-using Dungeon.Config.Items;
+using CoreScene.Config.Items;
 using UnityEngine;
 
-namespace Dungeon.Gameplay.Quests
+namespace CoreScene.Gameplay.Quests
 {
     [CreateAssetMenu(fileName = "NewQuest", menuName = "Quests/Quest Definition")]
     public sealed class QuestDefinition : ScriptableObject

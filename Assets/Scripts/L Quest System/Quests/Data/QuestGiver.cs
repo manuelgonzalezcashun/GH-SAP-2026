@@ -1,9 +1,9 @@
-using Dungeon.Core.Input;
-using Dungeon.Gameplay.Interaction;
-using Dungeon.Visual.UI.Quests;
+using CoreScene.Core.Input;
+using CoreScene.Gameplay.Interaction;
+using CoreScene.Visual.UI.Quests;
 using UnityEngine;
 
-namespace Dungeon.Gameplay.Quests {
+namespace CoreScene.Gameplay.Quests {
 
     public sealed class QuestGiver : Interactable
     {

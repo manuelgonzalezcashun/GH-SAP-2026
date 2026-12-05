@@ -1,10 +1,10 @@
 using System.Collections.Generic;
-using Dungeon.Core.Events;
-using Dungeon.Core.Events.Inventory;
-using Dungeon.Gameplay.Items;
+using CoreScene.Core.Events;
+using CoreScene.Core.Events.Inventory;
+using CoreScene.Gameplay.Items;
 using UnityEngine;
 
-namespace Dungeon.Gameplay.Quests
+namespace CoreScene.Gameplay.Quests
 {
     public sealed class QuestJournal : MonoBehaviour
     {
