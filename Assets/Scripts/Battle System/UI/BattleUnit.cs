@@ -11,6 +11,8 @@ public class BattleUnit : MonoBehaviour
     Color originalColor => Color.white;
     Color selectedColor => Color.red;
 
+    private bool unitDefeated => this == null || gameObject == null;
+
     #region Unit Animations
     readonly int takeDamageHash = Animator.StringToHash("TakeDamage");
     readonly int idleHash = Animator.StringToHash("Idle");
@@ -45,9 +47,12 @@ public class BattleUnit : MonoBehaviour
     }
     public void ClearUnit()
     {
-        _battler = null;
-        battlerImage.sprite = null;
-        gameObject.SetActive(false);
+        if (unitDefeated) return;
+
+        if (_battler != null)
+            _battler = null;
+
+        Destroy(gameObject);
     }
     void HighlightBattler(SelectTargetEvent data)
     {
