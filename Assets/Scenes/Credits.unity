@@ -176,9 +176,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "PRODUCED BY:\n\n\n\nPROGRAMMERS\n\n \n\n\nGAME DESIGN\n\n\n\nARTISTS &
-    ANIMATION\n\n\n\n\n\nSTORY - NARRATIVE DESIGN\n\n\n\nUI/UX\n\n\n\nSOUND DESIGNER\n\n\n\nFONTS\n\n\n\n\n\n\nSPEACIAL
-    THANKS TO"
+  m_text: "PRODUCED BY:\n\n\n\nPROJECT MANAGER:\n\n\n\nPROGRAMMERS\n\n \n\n\nGAME
+    DESIGN\n\n\n\nARTISTS & ANIMATION\n\n\n\n\n\nSTORY - NARRATIVE DESIGN\n\n\n\nUI/UX\n\n\n\nSOUND
+    DESIGNER\n\n\n\nFONTS\n\n\n\n\n\n\nSPEACIAL THANKS TO"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5c48af281055c4c43891a79bdc4cf46b, type: 2}
   m_sharedMaterial: {fileID: -5673451837669248765, guid: 5c48af281055c4c43891a79bdc4cf46b, type: 2}
@@ -711,12 +711,12 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\nMoon Garden\n\n\n\nManuel G. Cashun (Lead)\nMarco Erguetta \n\n\n\nMarco
-    Erguetta\n\n\n\nDante Castaneda (Character & Animator)\nLayia Bolden (Support)\nMonica
-    Phillips (Backgrounds & Tilemap)\n\n\n\nLayia Bolden\n\n\n\nMonica Phillips\n\n\n\nSimeon
-    Tedros\n\n\n\nAnnabel - oliver1301@gmail\nOooh Baby - Robert Leuschke\nPompiere
-    - Karolina Lach\nSaint Carell - Mans Greback\n\n\n\nGame Heads & Playtesters
-    \n\n\n\n\n\n\n\n\n\n\n\nTHANKS FOR PLAYING"
+  m_text: "\nMoon Garden\n\n\n\nSimeon Tedros\n\n\n\nManuel G. Cashun (Lead)\nMarco
+    Ergueta \n\n\n\nMarco Ergueta\n\n\n\nDante Castaneda (Character & Animator)\nLayia
+    Bolden (Support)\nMonica Phillips (Backgrounds & Tilemap)\n\n\n\nLayia Bolden\n\n\n\nMonica
+    Phillips\n\n\n\nSimeon Tedros\n\n\n\nAnnabel - oliver1301@gmail\nOooh Baby -
+    Robert Leuschke\nPompiere - Karolina Lach\nSaint Carell - Mans Greback\n\n\n\nGame
+    Heads & Playtesters \n\n\n\n\n\n\n\n\n\n\n\nTHANKS FOR PLAYING"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5c48af281055c4c43891a79bdc4cf46b, type: 2}
   m_sharedMaterial: {fileID: -5673451837669248765, guid: 5c48af281055c4c43891a79bdc4cf46b, type: 2}
