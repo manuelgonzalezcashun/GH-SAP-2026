@@ -200,9 +200,9 @@ A bottle of glimmering, unidentified pink liquid. It smells vaguely of rose peta
 
 * ->TalkToMitzli
 ===TalkToMitzli===
-Aditya! I didn't hear you come in. When did you get back? #Speaker: Mitzli
+Aditya! I didn't hear you come in. When did you get back? #Speaker: MItzli
 
-* Flighty as ever I see. -> Next
+* Flighty as ever I see. -> Next 
 * I got in a few minutes ago... -> Next
 
 === Next ===
@@ -210,7 +210,7 @@ We have much to discuss. #Speaker: Mitzli
 
 Tell me everything. #Speaker: Aditya
 
-1 hour later.
+One hour later. #Narrator
 
 That's all I know so far. #Speaker: Mitzli
 What can I do to help? #Speaker: Aditya
