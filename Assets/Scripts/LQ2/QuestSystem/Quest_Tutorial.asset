@@ -12,8 +12,46 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a8849a8a83a3e483b816922a6da8a6df, type: 3}
   m_Name: Quest_Tutorial
   m_EditorClassIdentifier: Assembly-CSharp::QuestData
-  questID: 
-  questTitle: 
-  questDescription: 
-  objectives: []
-  rewardXP: 100
+  questID: tutorial_test
+  questTitle: A Strange Disruption
+  questDescription: Collect ingredients for the recipe Sacinte gave you.
+  objectives:
+  - objectiveID: find_lavender
+    description: 'Scientific Name: Lavandula angustifolia
+
+
+      A sprig from a
+      small, grey-green, shrub that dons long stalks, Its plump flowers secrete a
+      soothing oil when squeezed.'
+    objectiveType: 0
+    requiredAmount: 1
+  - objectiveID: find_fabric_scraps
+    description: 'Fabric Scraps
+
+
+      Made from tightly woven cotton fibers. Its
+      jagged edges suggests it was torn from a larger bolt or discarded.'
+    objectiveType: 0
+    requiredAmount: 2
+  - objectiveID: 'find_golden_Oil '
+    description: 'Golden Oil
+
+
+      Viscous oil that glitters when appearing under
+      direct light.'
+    objectiveType: 0
+    requiredAmount: 1
+  - objectiveID: find_haint_tears
+    description: 'Haint Tears
+
+
+      Opalescent fruit that abundantly hangs from
+      the Whisperia tree. Commonly called, Haint Tears, this fruit references the
+      long  '
+    objectiveType: 0
+    requiredAmount: 1
+  - objectiveID: interact_sacinte_quest_1
+    description: 'Talk toSacinte '
+    objectiveType: 2
+    requiredAmount: 1
+  rewardXP: 500
