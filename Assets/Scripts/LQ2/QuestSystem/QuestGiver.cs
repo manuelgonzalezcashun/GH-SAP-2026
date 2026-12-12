@@ -5,13 +5,9 @@ public class QuestGiver : MonoBehaviour
 {
     [Header("Quest Settings")]
     public QuestData questToGive;
-
-    [Header("Interaction")]
-    public KeyCode interactionKey = KeyCode.E;
-
     private bool playerNearby;
 
-    private void OnTriggerEnter(Collider other)
+    private void OnTriggerEnter2D(Collider2D other)
     {
         if (other.CompareTag("Player"))
         {
@@ -21,7 +17,7 @@ public class QuestGiver : MonoBehaviour
         }
     }
 
-    private void OnTriggerExit(Collider other)
+    private void OnTriggerExit2D(Collider2D other)
     {
         if (other.CompareTag("Player"))
         {
@@ -34,7 +30,7 @@ public class QuestGiver : MonoBehaviour
         if (!playerNearby)
             return;
 
-        if (Input.GetKeyDown(interactionKey))
+        if (InputHandler.InteractPressed)
         {
             if (QuestManager.Instance != null &&
                 questToGive != null)
