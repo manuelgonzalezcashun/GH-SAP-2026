@@ -200,8 +200,6 @@ A bottle of glimmering, unidentified pink liquid. It smells vaguely of rose peta
 
 * ->TalkToMitzli
 
-SceneTransition.Instance.LoadScene("Cutscene Mitzli", SceneTransition.TransitionType.Fade, 1f);
-
 ===TalkToMitzli===
 Aditya! I didn't hear you come in. When did you get back? #Speaker: MItzli
 
@@ -288,19 +286,19 @@ Which way is it again? #Speaker: Aditya
 
 ===SacinteHouse===
 
-You enter a house rich in the scent of damp wood and warm spices. Steam is wafting off of a small pot kept hot by a small fire.
+You enter a house rich in the scent of damp wood and warm spices. Steam is wafting off of a small pot kept hot by a small fire. #Speaker: Narrator
 
 Mrs? Mrs. Sacinte are you in? It's urgent! #Speaker: Aditya
 
-There is a creaking upstairs.
+There is a creaking upstairs. #Speaker: Narrator
 
-Is that there John and Irma's little girl I hear down there? Certainly not. #Speaker: Sacinte
+Is that John and Irma's little girl I hear down there? Certainly not. #Speaker: Sacinte
 
-The voice belonged to a surprisingly short woman. She rounds the corner descending the stairs like a falling leaf.
+The voice belonged to a surprisingly short woman. She rounds the corner descending the stairs like a falling leaf. #Speaker: Narrator
 
 It is ma'am, how are yo- #Speaker: Aditya
 
-Ooooooh weee! I ain't seen you since you were- what? Fifteen-Sixteen? Now look atcha. Still a whole lotta trouble packed in ya, little lady? #Speaker:Sacinte
+Ooooooh weee! I ain't seen you since you were- what? Fifteen? Sixteen? Now look atcha. Still a whole lotta trouble packed in ya, little lady? #Speaker:Sacinte
 
 Aditya felt warm all over, like she had made herself at home in Sacinte's roiling soup pot. #Speaker: Narrator
 
@@ -327,9 +325,9 @@ That boy. Feet facing front, head on backwards. If he wasn't so hard headed, we 
 
 What is going on in Anea lately? #Speaker: Aditya
 
-Sacinte went to her cabinet and riffled through it as she talked, mostly to herself. 
+Sacinte went to her cabinet and rifled through it as she talked, mostly to herself. #Speaker: Narrator
 
-If I knew, I would've addressed it ages ago. I can't tell if its the people or the land that's more disturbed.
+If I knew, I would've addressed it ages ago. I can't tell if it's the people or the land that's more disturbed. #Speaker: Sacinte
 
 ...Forgive me. No use speaking on conjecture. #Speaker: Sacinte
 
@@ -337,7 +335,7 @@ I'm sorry but it appears I'm fresh out of all three ingredients... I believe her
 
 I'll keep my eyes open! If I find extra, I'll be sure to bring them back. #Speaker: Aditya
 
-You've always been such a sweet girl. But remember! Those ingredients aren't much help on their own. You must COMBINE them to get the EFFECT you desire  from it, ya' hear? #Speaker: Sacinte
+You've always been such a sweet girl. But remember! Those ingredients aren't much help on their own. You must COMBINE them to get the EFFECT you desire from it, ya' hear? #Speaker: Sacinte
 
 Yes ma'am. Combine Lavender, with Golden Oil and Fabric Scraps to get Soothing Salve. #Speaker: Aditya
 
