@@ -183,7 +183,7 @@ Poor fawn. How long have you been left here to rot? #Speaker: Aditya
 
 ===MitzliHouse===
 
-*[Object 1] 
+*[Object 1]
 A small black box. The key seems to be broken off inside of the lock, keeping it's contents sealed shut. #Speaker: Aditya
     **[Keep Looking] ->MitzliHouse
     **[Talk to Mitzli] ->TalkToMitzli
@@ -199,6 +199,9 @@ A bottle of glimmering, unidentified pink liquid. It smells vaguely of rose peta
 
 
 * ->TalkToMitzli
+
+SceneTransition.Instance.LoadScene("Cutscene Mitzli", SceneTransition.TransitionType.Fade, 1f);
+
 ===TalkToMitzli===
 Aditya! I didn't hear you come in. When did you get back? #Speaker: MItzli
 
@@ -241,7 +244,7 @@ Dr. Mitzli, you gotta come quick! #Speaker: Mitzli's Apprentice
 
 Mitzli helpeed the little girl up, dusting off her dirtied smock. #Speaker: Narrator
 
-What ails you, Name? #Speaker: Mitzli
+What ails you, Lu? #Speaker: Mitzli
 
 Not me! It's Townie1! Some monster attacked her house while Townie2 was away. We gotta help them! Cmon, lets go! NOW! #Speaker:Mitzli's Apprentice
 
@@ -249,15 +252,15 @@ Slow down. What did the monster look like? #Speaker: Mitzli
 
 Does it matter– #Speaker: Aditya
 
-I wouldn't bother asking if it didn't. What did it look like, Name? #Speaker: Mitzli
+I wouldn't bother asking if it didn't. What did it look like, Lucia? #Speaker: Mitzli
 
-I-I don't know. A black mist? I only saw it for a second after Townie1 screamed. I came to you as quick as I could. #Speaker: Mitzli's Apprentice
+I-I don't know. A black mist? I only saw it for a second after Ms. Aqilah screamed. I came to you as quick as I could. #Speaker: Lucia
 
 Mitzli muttered under his breath. #Speaker: Narrator
 
 Black mist... seen at dusk... #Speaker: Mitzli
 
-Aditya! Go find Sacinte and ask her for these ingredients (Recipe1)! Meet me back at Townie1's house, quickly. #Speaker: Mitzli
+Aditya! Go find Sacinte and ask her for the ingredients to make the (Soothing Salve)! Meet me back at Ms. Aqilah's house, quickly. #Speaker: Mitzli
 
 Of course. #Speaker: Aditya
 
@@ -268,17 +271,20 @@ Where was Mrs.Sacinte's house again? #Speaker: Aditya
 -> DONE
 
 ===POI4===
-Thats a rock. Never seen a rock before? #Speaker:Dev Team
+I really should find Sacinte's house. #Speaker: Aditya
 -> DONE
 
 ===POI5===
-Thats a tree... #Speaker: Dev Team
-You don't get out much do you? #Speaker: Dev Team
+I don't think it's this way...#Speaker: Aditya
 -> DONE
 
 ===POI6===
-Wow! A tree, but in green! Exhilerating. #Speaker: Dev Team
+Which way is it again? #Speaker: Aditya
 -> DONE
+
+*	{ not visit_SacinteHouse } 	[Go to Sacinte's House] -> visit_SacinteHouse
++ 	{ visit_SacinteHouse 	 } 		[Collect the Ingredients for the Recipe] -> visit_OpenWorldExploration
+
 
 ===SacinteHouse===
 
@@ -290,30 +296,30 @@ There is a creaking upstairs.
 
 Is that there John and Irma's little girl I hear down there? Certainly not. #Speaker: Sacinte
 
-A surprisingly short woman for the voice paired with her, rounds the corner as she descends downstairs.
+The voice belonged to a surprisingly short woman. She rounds the corner descending the stairs like a falling leaf.
 
 It is ma'am, how are yo- #Speaker: Aditya
 
 Ooooooh weee! I ain't seen you since you were- what? Fifteen-Sixteen? Now look atcha. Still a whole lotta trouble packed in ya, little lady? #Speaker:Sacinte
 
-Aditya felt warm all over, like she had made herself at home in Sacinte's soup pot. #Speaker: Narrator
+Aditya felt warm all over, like she had made herself at home in Sacinte's roiling soup pot. #Speaker: Narrator
 
-You betcha– Say I hate to interrupt our reunion, but Mitzli sent me over with very important duties. Something is up with Townie1. #Speaker: Aditya
+You betcha– Say, I hate to interrupt our reunion, but Mitzli sent me over with very important grunt work. Something is wrong with Ms. Aqilah. #Speaker: Aditya
 
-Child, something is always up with Townie1... #Speaker: Sacinte
+Child, when is something not wrong with her? #Speaker: Sacinte
 
-No, for real this time. Some little girl came up to us and said there was a monster attacking their house. #Speaker:Aditya
+For real this time. Some little girl came up to us and said there was a monster attacking their house. #Speaker:Aditya
 
 Monster? We don't have monsters here. Only Pneuma and forest beasts. #Speaker: Sacinte
 
-*[I can find out is origin later!]
+*[I'm not sure what she meant by monster...]
 *[Monster of the alchemic variety it sounds like...]
 
 I won't keep you then. What do you need. #Speaker: Sacinte
 
-These ingredients. #Speaker:Aditya
+Lavender, Golden Oil, and Fabric Scraps. #Speaker:Aditya
 
-Makeing yourself Recipe1? That will only work if it is a pneuma affected with StatusEffectName. #Speaker: Sacinte
+Making yourself some Soothing Salve? That will only work if it is a pneuma inflicted by Hopelessness. #Speaker: Sacinte
 
 Seems like that's a risk Mitzli is willing to take. #Speaker:Aditya
 
@@ -323,19 +329,34 @@ What is going on in Anea lately? #Speaker: Aditya
 
 Sacinte went to her cabinet and riffled through it as she talked, mostly to herself. 
 
+If I knew, I would've addressed it ages ago. I can't tell if its the people or the land that's more disturbed.
 
-Let me hush. No use in speaking on conjecture.
+...Forgive me. No use speaking on conjecture. #Speaker: Sacinte
 
-Here girl, is this what you need? #Speaker: Sacinte
+I'm sorry but it appears I'm fresh out of all three ingredients... I believe herbs and other ingredients can be found around the woodlands, but be careful in the wilder parts of Anea. I've heard stories... #Speaker: Sacinte
 
-You've obtained Ingredient 1, Ingredient 2, and Ingredient 3. You can now make Recipe1!
+I'll keep my eyes open! If I find extra, I'll be sure to bring them back. #Speaker: Aditya
 
-Yes, this is perfect, thank you! #Speaker: Aditya
+You've always been such a sweet girl. But remember! Those ingredients aren't much help on their own. You must COMBINE them to get the EFFECT you desire  from it, ya' hear? #Speaker: Sacinte
 
-Now remember, these things aren't much help on their own.You gotta combine them to get the EFFECT you want from it, ya' hear? #Speaker: Sacinte
-
-Yes ma'am. Combine Ingredient 1, with Ingredient 2 and Ingredient 3 to get Recipe1. #Speaker: Aditya
+Yes ma'am. Combine Lavender, with Golden Oil and Fabric Scraps to get Soothing Salve. #Speaker: Aditya
 
 Good. Now hurry along, go help our friends. #Speaker: Sacinte
+
+*   {not visit_SacinteHouse.collected_lavender.collected_golden_oil.collected_fabric_scraps } [I think I'm missing something...] -> visit_OpenWorldExploration
++	{ visit_SacinteHouse.collected_lavender.collected_golden_oil.collected_fabric_scraps } [ Return to Mitzli's House ] -> visit_CollectibleObtained
+
+==CollectibleObtained===
+You've obtained Lavender, Golden Oil, and Fabric Scraps. You can now make Soothing Salve!
+->MitzliEncounterPostSacinte
+
+==MitzliEncounterPostSacinte===
+You retrace your steps to find Ms. Aqilah's house, the ingredients in hand. #Speaker: Narrator   
+
+You're here! Quick I'll combine them for you. #Speaker: Mitzli
+
+As you hand them over, you hear a pained cry from inside the house. It's not a sound you've heard before... not from a human. #Speaker: Narrator
+
+->KeyGiver
 
 -> END 
