@@ -9,11 +9,11 @@ public class QuestPickup : MonoBehaviour
     public int amount = 1;
 
     [Header("Pickup Settings")]
-    public string playerTag = "Player";
+    public const string playerTag = "Player";
 
     private bool collected;
 
-    private void OnTriggerEnter(Collider other)
+    private void OnTriggerEnter2D(Collider2D other)
     {
         if (collected)
             return;
