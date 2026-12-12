@@ -280,10 +280,7 @@ I don't think it's this way...#Speaker: Aditya
 Which way is it again? #Speaker: Aditya
 -> DONE
 
-*	{ not visit_SacinteHouse } 	[Go to Sacinte's House] -> visit_SacinteHouse
-+ 	{ visit_SacinteHouse 	 } 		[Collect the Ingredients for the Recipe] -> visit_OpenWorldExploration
-
-
+-> SacinteHouse
 ===SacinteHouse===
 
 You enter a house rich in the scent of damp wood and warm spices. Steam is wafting off of a small pot kept hot by a small fire. #Speaker: Narrator
@@ -310,8 +307,10 @@ For real this time. Some little girl came up to us and said there was a monster 
 
 Monster? We don't have monsters here. Only Pneuma and forest beasts. #Speaker: Sacinte
 
-*[I'm not sure what she meant by monster...]
-*[Monster of the alchemic variety it sounds like...]
+* [I'm not sure what she meant by monster...] -> SacinteCont
+* [Monster of the alchemic variety it sounds like...] -> SacinteCont
+
+==SacinteCont==
 
 I won't keep you then. What do you need. #Speaker: Sacinte
 
@@ -341,11 +340,9 @@ Yes ma'am. Combine Lavender, with Golden Oil and Fabric Scraps to get Soothing S
 
 Good. Now hurry along, go help our friends. #Speaker: Sacinte
 
-*   {not visit_SacinteHouse.collected_lavender.collected_golden_oil.collected_fabric_scraps } [I think I'm missing something...] -> visit_OpenWorldExploration
-+	{ visit_SacinteHouse.collected_lavender.collected_golden_oil.collected_fabric_scraps } [ Return to Mitzli's House ] -> visit_CollectibleObtained
-
-==CollectibleObtained===
-You've obtained Lavender, Golden Oil, and Fabric Scraps. You can now make Soothing Salve!
+->Collectiblesbtained
+==Collectiblesbtained===
+You've obtained the recipe for Soothing Salve. Find Lavender, Golden Oil, and Fabric Scraps to craft it
 ->MitzliEncounterPostSacinte
 
 ==MitzliEncounterPostSacinte===
@@ -356,5 +353,3 @@ You're here! Quick I'll combine them for you. #Speaker: Mitzli
 As you hand them over, you hear a pained cry from inside the house. It's not a sound you've heard before... not from a human. #Speaker: Narrator
 
 -> END 
-
-->KeyGiver
