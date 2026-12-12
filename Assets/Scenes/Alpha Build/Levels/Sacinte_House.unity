@@ -7109,12 +7109,16 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 976595151215523184, guid: c6d5605664995c348839d1f2addb0a81, type: 3}
+      propertyPath: m_Size.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 976595151215523184, guid: c6d5605664995c348839d1f2addb0a81, type: 3}
       propertyPath: m_Size.y
-      value: 1.9220744
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 976595151215523184, guid: c6d5605664995c348839d1f2addb0a81, type: 3}
       propertyPath: m_Offset.y
-      value: 0.14489728
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 976595151215523184, guid: c6d5605664995c348839d1f2addb0a81, type: 3}
       propertyPath: m_IsTrigger
@@ -7122,11 +7126,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 976595151215523184, guid: c6d5605664995c348839d1f2addb0a81, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.x
-      value: 3
+      value: 1.28
       objectReference: {fileID: 0}
     - target: {fileID: 976595151215523184, guid: c6d5605664995c348839d1f2addb0a81, type: 3}
       propertyPath: m_SpriteTilingProperty.oldSize.y
-      value: 4.5
+      value: 1.28
       objectReference: {fileID: 0}
     - target: {fileID: 2626243388301522474, guid: c6d5605664995c348839d1f2addb0a81, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -7180,10 +7184,31 @@ PrefabInstance:
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 9016835212534987543, guid: c6d5605664995c348839d1f2addb0a81, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 923096197}
     - targetCorrespondingSourceObject: {fileID: 4989336830903025267, guid: c6d5605664995c348839d1f2addb0a81, type: 3}
       insertIndex: 3
       addedObject: {fileID: 643155447}
   m_SourcePrefab: {fileID: 100100000, guid: c6d5605664995c348839d1f2addb0a81, type: 3}
+--- !u!1 &923096196 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 9016835212534987543, guid: c6d5605664995c348839d1f2addb0a81, type: 3}
+  m_PrefabInstance: {fileID: 923096195}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &923096197
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 923096196}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aba33af24148b4dc3a91c5e0e6c36491, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::QuestGiver
+  questToGive: {fileID: 11400000, guid: 37455581d99ad4fc4a10f43665e10c90, type: 2}
 --- !u!1 &933039359
 GameObject:
   m_ObjectHideFlags: 0
