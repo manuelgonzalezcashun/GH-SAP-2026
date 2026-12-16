@@ -23,6 +23,7 @@ My Dearest Aditya,
 
 This is not the homecoming I had anticipated. I hope I can actually be of use to him. #Speaker:Aditya
 
+SceneTransition.Instance.LoadScene("Interaction Test", SceneTransition.TransitionType.Fade, 1f);
 
 -> InteractionTest
 ===InteractionTest===
@@ -63,3 +64,5 @@ Guests disembarking for Anea, please prepare for the next junction. #Speaker:Tra
 Ready or not... #Speaker:Aditya
 
 -> END
+
+SceneTransition.Instance.LoadScene("Scene 2", SceneTransition.TransitionType.Fade, 1f);
